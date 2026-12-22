@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ID card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,35 h54 a5,5 0 0 1 5,5 v28 a5,5 0 0 1 -5,5 h-54 a5,5 0 0 1 -5,-5 v-28 a5,5 0 0 1 5,-5 z" />
+    <!-- Photo area -->
+    <path
+        android:fillColor="#BCD3F2"
+        android:pathData="M31,43 h15 a2,2 0 0 1 2,2 v16 a2,2 0 0 1 -2,2 h-15 a2,2 0 0 1 -2,-2 v-16 a2,2 0 0 1 2,-2 z" />
+    <!-- Person silhouette -->
+    <path
+        android:fillColor="#14427A"
+        android:pathData="M40.5,47.5 m-3.2,0 a3.2,3.2 0 1 0 6.4,0 a3.2,3.2 0 1 0 -6.4,0" />
+    <path
+        android:fillColor="#14427A"
+        android:pathData="M34.2,60.5 c0,-3.8 2.8,-6.2 6.3,-6.2 c3.5,0 6.3,2.4 6.3,6.2 z" />
+    <!-- Text lines -->
+    <path
+        android:fillColor="#14427A"
+        android:pathData="M53,45 h21 a2,2 0 0 1 0,4 h-21 a2,2 0 0 1 0,-4 z" />
+    <path
+        android:fillColor="#9FB6D6"
+        android:pathData="M53,53 h15 a2,2 0 0 1 0,4 h-15 a2,2 0 0 1 0,-4 z" />
+    <path
+        android:fillColor="#9FB6D6"
+        android:pathData="M53,61 h11 a2,2 0 0 1 0,4 h-11 a2,2 0 0 0 0,-4 z" />
+    <!-- Verified check badge -->
+    <path
+        android:fillColor="#F2A900"
+        android:pathData="M74,62 m-10,0 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0" />
+    <path
+        android:fillColor="#14427A"
+        android:pathData="M69.2,62.2 l3.2,3.2 l6.2,-6.4 l1.6,1.6 l-7.8,8 l-4.8,-4.8 z" />
+</vector>

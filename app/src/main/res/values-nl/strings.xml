@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CopyID</string>
+
+    <!-- Algemeen -->
+    <string name="cd_back">Terug</string>
+    <string name="common_cancel">Annuleren</string>
+    <string name="loading_image">Foto wordt geladen…</string>
+    <string name="pin_label">Toegangscode (6 cijfers)</string>
+    <string name="pin_repeat_label">Herhaal toegangscode</string>
+    <string name="pin_error_length">De toegangscode bestaat uit 6 cijfers.</string>
+    <string name="pin_error_mismatch">De toegangscodes komen niet overeen.</string>
+    <string name="pin_error_wrong">Onjuiste toegangscode. Resterende pogingen: %1$d.</string>
+    <string name="pin_error_locked">Te veel onjuiste pogingen. Probeer het over %1$d seconden opnieuw.</string>
+    <string name="pin_error_generic">Er ging iets mis. Probeer het opnieuw.</string>
+
+    <!-- Startscherm -->
+    <string name="home_tagline">Maak veilig een kopie van je identiteitsbewijs</string>
+    <string name="home_subtitle">Streep gevoelige gegevens door en voeg een watermerk toe met ontvanger, doel en datum.</string>
+    <string name="home_action_camera_title">Maak een foto</string>
+    <string name="home_action_camera_sub">Fotografeer je identiteitsbewijs</string>
+    <string name="home_action_gallery_title">Kies uit galerij</string>
+    <string name="home_action_gallery_sub">Gebruik een bestaande foto</string>
+    <string name="home_action_vault_title">Mijn opgeslagen kopieën</string>
+    <string name="home_action_vault_sub_empty">Bewaar kopieën beveiligd op dit toestel</string>
+    <string name="home_vault_count">%1$d opgeslagen</string>
+    <string name="home_how_title">Zo werkt het</string>
+    <string name="home_step1_title">Leg je document vast</string>
+    <string name="home_step1_text">Maak een foto of kies een foto van je identiteitsbewijs, zoals een paspoort, identiteitskaart of rijbewijs.</string>
+    <string name="home_step2_title">Streep door wat niet nodig is</string>
+    <string name="home_step2_text">Sleep zwarte vlakken over gevoelige gegevens, zoals je persoonsnummer, documentnummer of geboortedatum. De app kan ze ook automatisch herkennen.</string>
+    <string name="home_step3_title">Voeg een watermerk toe</string>
+    <string name="home_step3_text">Zet erop voor wie de kopie is, waarvoor hij dient en op welke datum hij is gemaakt.</string>
+    <string name="home_step4_title">Deel, print of bewaar</string>
+    <string name="home_step4_text">Deel de kopie, druk hem af of bewaar hem versleuteld in de app.</string>
+    <string name="home_privacy_title">Blijft op je toestel</string>
+    <string name="home_privacy_text">De app gebruikt geen internetverbinding. Je foto\'s en kopieën worden alleen op dit toestel verwerkt.</string>
+    <string name="home_disclaimer">Onafhankelijke app, niet verbonden aan de Rijksoverheid of RvIG.</string>
+    <string name="home_info_cd">Over deze app</string>
+    <string name="home_camera_unavailable">Er is geen camera-app gevonden op dit toestel.</string>
+
+    <!-- Stap 1: doorstrepen -->
+    <string name="redact_step">Stap 1 van 3</string>
+    <string name="redact_title">Gegevens doorstrepen</string>
+    <string name="redact_instruction">Sleep over gegevens die niet voor de ontvanger bedoeld zijn om ze zwart te maken.</string>
+    <string name="redact_helper">Tik op een zwart vlak om het te verwijderen.</string>
+    <string name="redact_hint_overlay">Sleep om door te strepen</string>
+    <string name="redact_undo">Ongedaan</string>
+    <string name="redact_clear">Alles wissen</string>
+    <string name="redact_rotate">Draaien</string>
+    <string name="redact_auto">Automatisch</string>
+    <string name="redact_auto_running">Gegevens worden herkend…</string>
+    <string name="redact_auto_empty">Geen gevoelige gegevens automatisch herkend. Streep handmatig door.</string>
+    <string name="redact_auto_failed">Automatisch herkennen is niet gelukt. Streep handmatig door.</string>
+    <string name="redact_auto_found">Herkend: %1$d</string>
+    <string name="redact_auto_review">Bekijken</string>
+    <string name="redact_next">Volgende: watermerk</string>
+    <string name="redact_discard_title">Kopie weggooien?</string>
+    <string name="redact_discard_text">De foto en alle doorgehaalde gegevens gaan verloren.</string>
+    <string name="redact_discard_confirm">Weggooien</string>
+    <string name="redact_discard_cancel">Doorgaan met bewerken</string>
+
+    <!-- Herkende categorieën -->
+    <string name="cat_personal_number">Persoonsnummer / nationaal ID (bijv. BSN)</string>
+    <string name="cat_document_number">Documentnummer</string>
+    <string name="cat_date_of_birth">Geboortedatum</string>
+    <string name="cat_place_of_birth">Geboorteplaats</string>
+    <string name="cat_nationality">Nationaliteit</string>
+    <string name="cat_mrz">MRZ-code</string>
+
+    <!-- Blad met voorstellen -->
+    <string name="redact_sheet_title">Herkende gegevens</string>
+    <string name="redact_sheet_text">Kies welke gegevens je automatisch wilt doorstrepen. Daarna kun je altijd nog vlakken toevoegen of verwijderen.</string>
+    <string name="redact_sheet_apply">Doorstrepen (%1$d)</string>
+    <string name="redact_sheet_skip">Zelf doorstrepen</string>
+
+    <!-- Stap 2: watermerk -->
+    <string name="watermark_step">Stap 2 van 3</string>
+    <string name="watermark_title">Watermerk toevoegen</string>
+    <string name="watermark_instruction">Zet op de kopie voor wie hij bedoeld is, waarvoor hij dient en op welke datum hij is gemaakt.</string>
+    <string name="watermark_recipient_label">Voor wie is deze kopie bedoeld?</string>
+    <string name="watermark_recipient_placeholder">Bijv. Belastingdienst of werkgever</string>
+    <string name="watermark_purpose_label">Waarvoor is deze kopie bedoeld?</string>
+    <string name="watermark_purpose_placeholder">Bijv. Sollicitatie</string>
+    <string name="watermark_date_label">Datum</string>
+    <string name="watermark_date_note">Vandaag: %1$s</string>
+    <string name="watermark_preview_title">Voorbeeld</string>
+    <string name="watermark_note">Deze tekst en de datum worden als watermerk over de hele kopie geplaatst.</string>
+    <string name="watermark_next">Volgende: kopie klaar</string>
+    <string name="watermark_recipient_required">Vul in voor wie de kopie bedoeld is.</string>
+    <string name="watermark_purpose_required">Vul in waarvoor de kopie bedoeld is.</string>
+    <string name="watermark_for_prefix">Voor</string>
+    <string name="watermark_purpose_prefix">Doel</string>
+    <string name="watermark_date_prefix">Datum</string>
+
+    <!-- Stap 3: resultaat -->
+    <string name="result_step">Stap 3 van 3</string>
+    <string name="result_title">Kopie is klaar</string>
+    <string name="result_preparing">Kopie wordt gemaakt…</string>
+    <string name="result_ready_note">Controleer de kopie goed voordat je hem deelt.</string>
+    <string name="result_summary_redactions">Doorgehaalde vakken: %1$d</string>
+    <string name="result_no_redactions">Let op: je hebt geen gegevens doorstreept.</string>
+    <string name="result_share">Deel kopie</string>
+    <string name="result_print">Afdrukken</string>
+    <string name="result_save">Veilig bewaren</string>
+    <string name="result_new">Nieuwe kopie maken</string>
+    <string name="result_warning_title">Controleer de kopie</string>
+    <string name="result_warning_text">Je bent zelf verantwoordelijk voor wat je doorstreept en met wie je de kopie deelt. Deel alleen wat nodig is.</string>
+    <string name="result_saved_snackbar">Kopie versleuteld opgeslagen in Mijn kopieën.</string>
+    <string name="result_share_subject">Kopie identiteitsbewijs</string>
+    <string name="result_render_failed">De kopie kon niet worden gemaakt.</string>
+    <string name="result_save_failed">Opslaan is niet gelukt.</string>
+    <string name="result_share_failed">De kopie kon niet worden voorbereid.</string>
+    <string name="result_share_unavailable">Geen app gevonden om mee te delen.</string>
+    <string name="result_saving">Opslaan…</string>
+    <string name="result_leave_title">Deze kopie verlaten?</string>
+    <string name="result_leave_text">De kopie wordt niet verwijderd, maar wordt nergens bewaard tenzij je hem in Mijn kopieën hebt opgeslagen.</string>
+    <string name="result_leave_confirm">Nieuwe kopie</string>
+    <string name="result_leave_cancel">Blijf hier</string>
+
+    <!-- Dialoogvenster opslaan -->
+    <string name="save_dialog_create_title">Toegangscode instellen</string>
+    <string name="save_dialog_create_text">Kies een 6-cijferige toegangscode. Daarmee beveilig je deze en andere opgeslagen kopieën.</string>
+    <string name="save_dialog_verify_title">Toegangscode invoeren</string>
+    <string name="save_dialog_verify_text">Voer je toegangscode in om de kopie veilig op te slaan.</string>
+    <string name="save_dialog_create_action">Instellen en opslaan</string>
+    <string name="save_dialog_verify_action">Opslaan</string>
+
+    <!-- Kluis -->
+    <string name="vault_title">Mijn opgeslagen kopieën</string>
+    <string name="vault_gate_create_title">Beveilig je kopieën</string>
+    <string name="vault_gate_create_text">Kies een 6-cijferige toegangscode. Opgeslagen kopieën worden versleuteld bewaard en zijn alleen met deze code te bekijken.</string>
+    <string name="vault_gate_create_note">Ben je je toegangscode kwijt? Dan kunnen opgeslagen kopieën niet worden hersteld.</string>
+    <string name="vault_gate_create_action">Toegangscode instellen</string>
+    <string name="vault_gate_unlock_title">Voer je toegangscode in</string>
+    <string name="vault_gate_unlock_text">Ontgrendel je kluis om je opgeslagen kopieën te bekijken.</string>
+    <string name="vault_gate_unlock_action">Ontgrendelen</string>
+    <string name="vault_gate_forgot">Toegangscode vergeten?</string>
+    <string name="vault_forgot_title">Toegangscode vergeten?</string>
+    <string name="vault_forgot_text">Om je gegevens te beschermen kunnen opgeslagen kopieën niet worden teruggehaald zonder toegangscode. Alle opgeslagen kopieën worden gewist. Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="vault_forgot_confirm">Alles wissen</string>
+    <string name="vault_forgot_cancel">Annuleren</string>
+    <string name="vault_forgot_done">Opgeslagen kopieën zijn gewist.</string>
+    <string name="vault_no_device_lock_title">Tip: beveilig je toestel</string>
+    <string name="vault_no_device_lock_text">Je toestel heeft geen vergrendelscherm. Stel een pincode, patroon of wachtwoord in via de instellingen voor extra bescherming.</string>
+    <string name="vault_loading">Kluis wordt geopend…</string>
+
+    <!-- Lijst met kopieën -->
+    <string name="vault_list_title">Mijn kopieën</string>
+    <string name="vault_list_lock_cd">Kluis vergrendelen</string>
+    <string name="vault_list_empty_title">Nog geen kopieën opgeslagen</string>
+    <string name="vault_list_empty_text">Maak een veilige kopie en kies daarna ‘Veilig bewaren’ om hem hier versleuteld op te slaan.</string>
+    <string name="vault_list_empty_action">Nieuwe kopie maken</string>
+    <string name="vault_item_for">Voor: %1$s</string>
+    <string name="vault_item_purpose">Doel: %1$s</string>
+    <string name="vault_item_date">Datum kopie: %1$s</string>
+    <string name="vault_item_saved_at">Opgeslagen op %1$s</string>
+    <string name="vault_thumb_cd">Voorbeeld van de kopie</string>
+
+    <!-- Detailweergave -->
+    <string name="vault_detail_title">Kopie</string>
+    <string name="vault_detail_for">Voor</string>
+    <string name="vault_detail_purpose">Doel</string>
+    <string name="vault_detail_date">Datum op kopie</string>
+    <string name="vault_detail_saved">Opgeslagen op</string>
+    <string name="vault_detail_redactions">Doorgehaalde vakken</string>
+    <string name="vault_detail_share">Delen</string>
+    <string name="vault_detail_print">Afdrukken</string>
+    <string name="vault_detail_delete">Verwijderen</string>
+    <string name="vault_detail_loading">Kopie wordt geladen…</string>
+    <string name="vault_detail_missing">Deze kopie kon niet worden geladen.</string>
+    <string name="vault_delete_title">Kopie verwijderen?</string>
+    <string name="vault_delete_text">Deze opgeslagen kopie wordt definitief verwijderd. Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="vault_delete_confirm">Verwijderen</string>
+    <string name="vault_delete_done">Kopie verwijderd.</string>
+    <string name="vault_print_job">Kopie identiteitsbewijs</string>
+
+    <!-- Over -->
+    <string name="about_title">Over deze app</string>
+    <string name="about_intro_title">Wat doet deze app?</string>
+    <string name="about_intro_text">Met deze app maak je een veilige kopie van elk identiteitsbewijs, zoals een paspoort, identiteitskaart, rijbewijs of verblijfsdocument. Je streep gevoelige gegevens door, voegt een watermerk toe met ontvanger, doel en datum en kunt de kopie daarna delen, afdrukken of versleuteld bewaren. De app is niet beperkt tot één land: veelvoorkomende veldnamen worden in meerdere talen herkend.</string>
+    <string name="about_conditions_title">Gebruiksvoorwaarden</string>
+    <string name="about_conditions_text">Gebruik de app alleen voor niet-commerciële doeleinden. Je bent zelf verantwoordelijk voor het controleren van de doorgehaalde gegevens en voor de vraag met wie en hoe je de kopie deelt. De app wordt geleverd zonder garanties.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy_text">Alle verwerking gebeurt op je toestel. De app heeft geen internettoegang en verzamelt of verstuurt geen gegevens. De tekstherkenning gebruikt een on-device model van Google ML Kit. Opgeslagen kopieën worden versleuteld met AES-256-GCM met een sleutel die alleen met jouw toegangscode kan worden ontgrendeld.</string>
+    <string name="about_disclaimer_title">Let op</string>
+    <string name="about_disclaimer_text">Dit is een onafhankelijke app en is niet afkomstig van en niet verbonden aan de Rijksoverheid, RvIG of een officiële instantie. Gebruik van de app is voor eigen risico.</string>
+    <string name="about_version">Versie %1$s</string>
+    <string name="about_done">Sluiten</string>
+
+    <!-- Overig -->
+    <string name="snackbar_image_failed">De afbeelding kon niet worden geladen.</string>
+</resources>

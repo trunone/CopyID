@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CopyID</string>
+
+    <!-- Common -->
+    <string name="cd_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="loading_image">Loading photo…</string>
+    <string name="pin_label">Access code (6 digits)</string>
+    <string name="pin_repeat_label">Repeat access code</string>
+    <string name="pin_error_length">The access code consists of 6 digits.</string>
+    <string name="pin_error_mismatch">The access codes do not match.</string>
+    <string name="pin_error_wrong">Incorrect access code. Attempts remaining: %1$d.</string>
+    <string name="pin_error_locked">Too many incorrect attempts. Try again in %1$d seconds.</string>
+    <string name="pin_error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Home -->
+    <string name="home_tagline">Make a safe copy of your identity document</string>
+    <string name="home_subtitle">Cross out sensitive data and add a watermark with recipient, purpose and date.</string>
+    <string name="home_action_camera_title">Take a photo</string>
+    <string name="home_action_camera_sub">Photograph your identity document</string>
+    <string name="home_action_gallery_title">Choose from gallery</string>
+    <string name="home_action_gallery_sub">Use an existing photo</string>
+    <string name="home_action_vault_title">My saved copies</string>
+    <string name="home_action_vault_sub_empty">Store copies securely on this device</string>
+    <string name="home_vault_count">%1$d saved</string>
+    <string name="home_how_title">How it works</string>
+    <string name="home_step1_title">Capture your document</string>
+    <string name="home_step1_text">Take a photo or choose a photo of your identity document, such as a passport, ID card or driving licence.</string>
+    <string name="home_step2_title">Cross out what is not needed</string>
+    <string name="home_step2_text">Drag black boxes over sensitive data such as your personal ID number, document number or date of birth. The app can also detect them automatically.</string>
+    <string name="home_step3_title">Add a watermark</string>
+    <string name="home_step3_text">State who the copy is for, what it is for and on which date it was made.</string>
+    <string name="home_step4_title">Share, print or save</string>
+    <string name="home_step4_text">Share the copy, print it or store it encrypted inside the app.</string>
+    <string name="home_privacy_title">Stays on your device</string>
+    <string name="home_privacy_text">This app uses no internet connection. Your photos and copies are processed on this device only.</string>
+    <string name="home_disclaimer">Independent app. Not affiliated with any government or official body.</string>
+    <string name="home_info_cd">About this app</string>
+    <string name="home_camera_unavailable">No camera app was found on this device.</string>
+
+    <!-- Redact step -->
+    <string name="redact_step">Step 1 of 3</string>
+    <string name="redact_title">Cross out data</string>
+    <string name="redact_instruction">Drag across data that is not meant for the recipient to black it out.</string>
+    <string name="redact_helper">Tap a black box to remove it.</string>
+    <string name="redact_hint_overlay">Drag to cross out</string>
+    <string name="redact_undo">Undo</string>
+    <string name="redact_clear">Clear all</string>
+    <string name="redact_rotate">Rotate</string>
+    <string name="redact_auto">Auto-detect</string>
+    <string name="redact_auto_running">Detecting data…</string>
+    <string name="redact_auto_empty">No sensitive data was detected automatically. Cross out manually.</string>
+    <string name="redact_auto_failed">Automatic detection failed. Cross out manually.</string>
+    <string name="redact_auto_found">Detected: %1$d</string>
+    <string name="redact_auto_review">Review</string>
+    <string name="redact_next">Next: watermark</string>
+    <string name="redact_discard_title">Discard this copy?</string>
+    <string name="redact_discard_text">The photo and all crossed-out data will be lost.</string>
+    <string name="redact_discard_confirm">Discard</string>
+    <string name="redact_discard_cancel">Keep editing</string>
+
+    <!-- Detected categories -->
+    <string name="cat_personal_number">National ID / personal number</string>
+    <string name="cat_document_number">Document number</string>
+    <string name="cat_date_of_birth">Date of birth</string>
+    <string name="cat_place_of_birth">Place of birth</string>
+    <string name="cat_nationality">Nationality</string>
+    <string name="cat_mrz">MRZ code</string>
+
+    <!-- Suggestion sheet -->
+    <string name="redact_sheet_title">Detected data</string>
+    <string name="redact_sheet_text">Choose which data you want to black out automatically. You can always add or remove boxes afterwards.</string>
+    <string name="redact_sheet_apply">Cross out (%1$d)</string>
+    <string name="redact_sheet_skip">Cross out manually</string>
+
+    <!-- Watermark step -->
+    <string name="watermark_step">Step 2 of 3</string>
+    <string name="watermark_title">Add a watermark</string>
+    <string name="watermark_instruction">State who the copy is for, what it is for and on which date it was made.</string>
+    <string name="watermark_recipient_label">Who is this copy for?</string>
+    <string name="watermark_recipient_placeholder">E.g. Employer, bank or landlord</string>
+    <string name="watermark_purpose_label">What is this copy for?</string>
+    <string name="watermark_purpose_placeholder">E.g. Job application</string>
+    <string name="watermark_date_label">Date</string>
+    <string name="watermark_date_note">Today: %1$s</string>
+    <string name="watermark_preview_title">Preview</string>
+    <string name="watermark_note">This text and the date are shown as a watermark across the whole copy.</string>
+    <string name="watermark_next">Next: copy is ready</string>
+    <string name="watermark_recipient_required">Enter who the copy is for.</string>
+    <string name="watermark_purpose_required">Enter what the copy is for.</string>
+    <string name="watermark_for_prefix">For</string>
+    <string name="watermark_purpose_prefix">Purpose</string>
+    <string name="watermark_date_prefix">Date</string>
+
+    <!-- Result step -->
+    <string name="result_step">Step 3 of 3</string>
+    <string name="result_title">Copy is ready</string>
+    <string name="result_preparing">Creating copy…</string>
+    <string name="result_ready_note">Check the copy carefully before you share it.</string>
+    <string name="result_summary_redactions">Boxes crossed out: %1$d</string>
+    <string name="result_no_redactions">Note: you have not crossed out any data.</string>
+    <string name="result_share">Share copy</string>
+    <string name="result_print">Print</string>
+    <string name="result_save">Save securely</string>
+    <string name="result_new">Make a new copy</string>
+    <string name="result_warning_title">Check the copy</string>
+    <string name="result_warning_text">You are responsible for what you cross out and with whom you share the copy. Only share what is necessary.</string>
+    <string name="result_saved_snackbar">Copy stored encrypted in My copies.</string>
+    <string name="result_share_subject">Copy of identity document</string>
+    <string name="result_render_failed">The copy could not be created.</string>
+    <string name="result_save_failed">Saving failed.</string>
+    <string name="result_share_failed">The copy could not be prepared.</string>
+    <string name="result_share_unavailable">No app was found to share with.</string>
+    <string name="result_saving">Saving…</string>
+    <string name="result_leave_title">Leave this copy?</string>
+    <string name="result_leave_text">The copy is not deleted, but it is not kept anywhere unless you saved it to My copies.</string>
+    <string name="result_leave_confirm">New copy</string>
+    <string name="result_leave_cancel">Stay here</string>
+
+    <!-- Save dialog -->
+    <string name="save_dialog_create_title">Set an access code</string>
+    <string name="save_dialog_create_text">Choose a 6-digit access code. It protects this and other saved copies.</string>
+    <string name="save_dialog_verify_title">Enter access code</string>
+    <string name="save_dialog_verify_text">Enter your access code to save the copy securely.</string>
+    <string name="save_dialog_create_action">Set and save</string>
+    <string name="save_dialog_verify_action">Save</string>
+
+    <!-- Vault gate -->
+    <string name="vault_title">My saved copies</string>
+    <string name="vault_gate_create_title">Protect your copies</string>
+    <string name="vault_gate_create_text">Choose a 6-digit access code. Saved copies are stored encrypted and can only be viewed with this code.</string>
+    <string name="vault_gate_create_note">If you lose your access code, saved copies cannot be recovered.</string>
+    <string name="vault_gate_create_action">Set access code</string>
+    <string name="vault_gate_unlock_title">Enter your access code</string>
+    <string name="vault_gate_unlock_text">Unlock your vault to view your saved copies.</string>
+    <string name="vault_gate_unlock_action">Unlock</string>
+    <string name="vault_gate_forgot">Forgot access code?</string>
+    <string name="vault_forgot_title">Forgot access code?</string>
+    <string name="vault_forgot_text">To protect your data, saved copies cannot be recovered without the access code. All saved copies will be erased. This cannot be undone.</string>
+    <string name="vault_forgot_confirm">Erase everything</string>
+    <string name="vault_forgot_cancel">Cancel</string>
+    <string name="vault_forgot_done">Saved copies have been erased.</string>
+    <string name="vault_no_device_lock_title">Tip: secure your device</string>
+    <string name="vault_no_device_lock_text">Your device has no lock screen. Set a PIN, pattern or password in the system settings for extra protection.</string>
+    <string name="vault_loading">Opening vault…</string>
+
+    <!-- Vault list -->
+    <string name="vault_list_title">My copies</string>
+    <string name="vault_list_lock_cd">Lock vault</string>
+    <string name="vault_list_empty_title">No copies saved yet</string>
+    <string name="vault_list_empty_text">Create a safe copy and choose “Save securely” to keep it here encrypted.</string>
+    <string name="vault_list_empty_action">Make a new copy</string>
+    <string name="vault_item_for">For: %1$s</string>
+    <string name="vault_item_purpose">Purpose: %1$s</string>
+    <string name="vault_item_date">Copy date: %1$s</string>
+    <string name="vault_item_saved_at">Saved on %1$s</string>
+    <string name="vault_thumb_cd">Preview of the copy</string>
+
+    <!-- Vault detail -->
+    <string name="vault_detail_title">Copy</string>
+    <string name="vault_detail_for">For</string>
+    <string name="vault_detail_purpose">Purpose</string>
+    <string name="vault_detail_date">Date on copy</string>
+    <string name="vault_detail_saved">Saved on</string>
+    <string name="vault_detail_redactions">Boxes crossed out</string>
+    <string name="vault_detail_share">Share</string>
+    <string name="vault_detail_print">Print</string>
+    <string name="vault_detail_delete">Delete</string>
+    <string name="vault_detail_loading">Loading copy…</string>
+    <string name="vault_detail_missing">This copy could not be loaded.</string>
+    <string name="vault_delete_title">Delete this copy?</string>
+    <string name="vault_delete_text">This saved copy will be permanently deleted. This cannot be undone.</string>
+    <string name="vault_delete_confirm">Delete</string>
+    <string name="vault_delete_done">Copy deleted.</string>
+    <string name="vault_print_job">Copy of identity document</string>
+
+    <!-- About -->
+    <string name="about_title">About this app</string>
+    <string name="about_intro_title">What does this app do?</string>
+    <string name="about_intro_text">With this app you make a safe copy of any identity document, such as a passport, ID card, driving licence or residence permit. You cross out sensitive data, add a watermark with recipient, purpose and date, and then share, print or store the copy encrypted. The app is not limited to one country: common field labels are recognized in several languages.</string>
+    <string name="about_conditions_title">Conditions of use</string>
+    <string name="about_conditions_text">Use the app only for non-commercial purposes. You are personally responsible for checking which data you have crossed out and with whom and how you share the copy. The app is provided without any guarantee.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy_text">All processing happens on your device. The app has no internet access and collects or sends no data. Text recognition uses an on-device Google ML Kit model. Saved copies are encrypted with AES-256-GCM using a key that can only be unlocked with your access code.</string>
+    <string name="about_disclaimer_title">Please note</string>
+    <string name="about_disclaimer_text">This is an independent app. It does not come from, and is not connected to, any government body or official service. Use of the app is at your own risk.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_done">Close</string>
+
+    <!-- Misc -->
+    <string name="snackbar_image_failed">The image could not be loaded.</string>
+</resources>
