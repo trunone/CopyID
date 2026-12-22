@@ -1,5 +1,7 @@
 # CopyID
 
+[MIT licensed](LICENSE)
+
 An independent, general-purpose Android app for making **safe copies of identity documents from
 any country**: cross out sensitive data, add a watermark with recipient, purpose and date, and
 then share, print or store the copy encrypted behind an access code.
@@ -198,3 +200,7 @@ adb shell am start -n com.truno.copyid/.MainActivity
 - Recipient and purpose are limited to 60 and 80 characters; the date is set to today.
 - One 6-digit access code; changing the code is done by wiping the vault and saving again.
 - Debug builds do not set `FLAG_SECURE`; release builds do.
+
+## License
+
+Released under the [MIT License](LICENSE) © 2026 Jason Wu.
